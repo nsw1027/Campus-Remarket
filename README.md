@@ -307,6 +307,20 @@ erDiagram
 | 사장·매니저 센터 | `/react/index.html#/owner` | `/owner/` ([owner.html](src/main/resources/templates/pages/owner.html)) |
 | 관리자 센터 | `/react/index.html#/admin` | `/admin/` ([admin.html](src/main/resources/templates/pages/admin.html)) |
 
+### 📸 화면 캡처
+
+| 메인 | 중고거래 마켓 |
+|---|---|
+| ![메인](01_main.jpg) | ![중고거래](02_market.jpg) |
+
+| 캠퍼스 주변 가게 | 로그인 (담당) |
+|---|---|
+| ![주변 가게](03_shops.jpg) | ![로그인](04_login.jpg) |
+
+| 회원가입 (담당) |
+|---|
+| ![회원가입](05_signup.jpg) |
+
 ### 핵심 REST API 요약
 | 도메인 | 주요 엔드포인트 |
 | --- | --- |
